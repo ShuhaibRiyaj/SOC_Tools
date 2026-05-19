@@ -1,0 +1,59 @@
+# Blue Team Tools Reference
+
+> SOC Analyst study notes — tools every analyst should know, one sentence each.
+
+---
+
+## SIEM
+
+| Tool | What it does |
+|------|-------------|
+| **Splunk** | Search and correlate logs using SPL (Search Processing Language) |
+| **Microsoft Sentinel** | Cloud-native SIEM built on Azure, integrates with Microsoft stack |
+| **IBM QRadar** | Enterprise SIEM with built-in UEBA and threat detection rules |
+| **Sumo Logic** | Cloud-native log analytics and security monitoring platform |
+
+---
+
+## EDR
+
+| Tool | What it does |
+|------|-------------|
+| **CrowdStrike Falcon** | Cloud-delivered EDR with threat graph and real-time response |
+| **SentinelOne** | AI-driven EDR with autonomous detection and rollback capability |
+| **Carbon Black (VMware)** | Behavioral EDR focused on process and endpoint activity |
+| **Microsoft Defender for Endpoint** | Windows-native EDR integrated with Microsoft 365 |
+
+---
+
+## Threat Intelligence
+
+| Tool | What it does |
+|------|-------------|
+| **MISP** | Open-source platform for sharing and correlating IOCs across communities |
+| **OpenCTI** | Structured threat intelligence knowledge graph using STIX2 format |
+| **AlienVault OTX** | Community-driven threat intelligence with shareable "pulses" |
+
+---
+
+## Forensics
+
+| Tool | What it does |
+|------|-------------|
+| **Autopsy** | Open-source GUI tool for disk and file system forensic analysis |
+| **Volatility** | Memory forensics framework for analyzing RAM dumps |
+| **FTK (Forensic Toolkit)** | Commercial tool for evidence acquisition and analysis |
+
+---
+
+## Network
+
+| Tool | What it does |
+|------|-------------|
+| **Wireshark** | Packet capture and deep inspection with a graphical interface |
+| **Zeek (Bro)** | Generates network metadata logs (conn, DNS, HTTP) for analysis |
+| **Suricata** | Open-source IDS/IPS that matches signatures and can block traffic |
+
+---
+
+*Part of my [SOC Analyst Portfolio](../README.md) — built during a structured 30-day SOC study sprint.*
